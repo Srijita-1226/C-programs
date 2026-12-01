@@ -31,8 +31,8 @@ int main ()
 		}
 	}
 	
-	printf("Sum of even indexed elements : %d\n", sum_even);
-	printf("Sum of odd indexed elements : %d\n", sum_odd);
+	printf("Sum of the even indexed elements : %d\n", sum_even);
+	printf("Sum of the odd indexed elements : %d\n", sum_odd);
 	
 	return 0;
 }
